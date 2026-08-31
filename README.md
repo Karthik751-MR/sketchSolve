@@ -1,46 +1,67 @@
-﻿<div align="center">
+# SketchSolve
 
-# âœï¸ SketchSolve (AI Visual Problem & Math Solver)
+> A multimodal AI workspace for solving visual STEM problems from sketches.
 
-Draw mathematical equations, chemical structures, or physics problems on a digital canvas and receive real-time step-by-step AI solutions.
+SketchSolve lets users draw mathematical expressions and other visual problems on a digital canvas and send the captured input through a Python API to a multimodal AI model for interpretation and step-by-step assistance.
 
-[![Vite](https://img.shields.io/badge/Vite-5.0-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
-[![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
-[![Python](https://img.shields.io/badge/Python-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
-[![Gemini AI](https://img.shields.io/badge/Gemini-Vision_AI-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://ai.google.dev/)
+## Features
 
-</div>
+- Interactive drawing canvas
+- Multiple stroke colors and highlighter mode
+- Eraser and canvas controls
+- Image-based AI problem interpretation
+- Step-by-step solution responses
+- React frontend with FastAPI backend
 
----
+## Tech Stack
 
-## âœ¨ Highlights
+- React + Vite
+- Python + FastAPI
+- Gemini multimodal AI
+- HTML5 Canvas
 
-- ðŸŽ¨ **Multi-Color Drawing Canvas**: Customizable strokes, highlighter mode, and eraser functionality.
-- ðŸ’¡ **Multimodal AI Solver**: Analyzes canvas image captures using Gemini Vision models to compute complex solutions.
-- ðŸ“ **Step-by-Step Explanations**: Returns detailed breakdowns and mathematical proofs.
+## Project Structure
 
----
+```text
+sketchSolve/
+├── sketchSolveAi/     # React/Vite frontend
+├── solveAiPy/         # FastAPI backend
+├── .gitignore
+└── README.md
+```
 
-## ðŸš€ Quick Start
+## Getting Started
 
-### 1. Backend (Python FastAPI)
-`ash
-cd sketchSolve/solveAiPy
+### Backend
+
+```bash
+cd solveAiPy
 python -m venv venv
-.\venv\Scripts\activate
-pip install -r requirements.txt  # Or install fastapi uvicorn google-generativeai
-python main.py
-`
+```
 
-### 2. Frontend (Vite + React)
-`ash
+Windows:
+
+```powershell
+.\venv\Scripts\activate
+```
+
+Install dependencies and start the API:
+
+```bash
+pip install -r requirements.txt
+python main.py
+```
+
+### Frontend
+
+```bash
 cd ../sketchSolveAi
 npm install
 npm run dev
-`
+```
 
----
+Configure the Gemini/API credentials required by the backend using environment variables. Do not commit secrets.
 
-## ðŸ‘¤ Author
+## Author
 
-- **Karthik** - [@Karthik751-MR](https://github.com/Karthik751-MR)
+**Karthik Raj M R** — [@Karthik751-MR](https://github.com/Karthik751-MR)
